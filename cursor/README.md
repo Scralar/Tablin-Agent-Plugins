@@ -15,7 +15,7 @@ In Cursor, add this repository as a plugin source (the install file is `.cursor-
 
 ## Connect
 
-1. On the desk, open **Settings**, then **Agent link**. Choose **Connect** if this PC is not paired, then turn **Turn Agent link on** on.
+1. On the desk, open **Settings**, then **Agent link**. Choose **Pair** if the status says **Not paired**. If it says **Paused**, turn **Sharing** on.
 2. In Cursor, choose **Authenticate** on this plugin and sign in in the browser.
 3. Ask Cursor to do something in Tablin. While it works, the desk glows and a toast names Cursor and what it is doing.
 
@@ -32,7 +32,7 @@ Before plugin 1.1.0 the server was named `desk`. After updating, it shows as `ta
 The tool result carries an `errorCode`. The skill lists all of them. The common ones:
 
 - `desk_offline`: the desk is closed. Open it and retry.
-- `agent_off`: Agent link is off in Settings.
+- `agent_off`: Sharing is paused in Settings. Turn Sharing on. Do not pair again.
 - `sign_in_required`: choose **Authenticate** again.
 - `desk_busy`: too many calls at once. Wait a few seconds and retry.
 - `link_interrupted`: the call did not finish in time. Retry once.
