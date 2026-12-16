@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "3.0.4",
+  "version": "3.1.0",
   "address": "https://3-9-77-189.sslip.io/mcp",
   "plugins": [
     {
@@ -9,11 +9,11 @@
       "folder": "tablin-agent-link-claude",
       "zip": "tablin-agent-link-claude.zip",
       "archive": "dist/tablin-agent-link-claude.zip",
-      "sha256": "860133e1b789b5639a7cf4dc87a6199ba2eb9646ec8ba66737491c22fedd44ea",
+      "sha256": "5651f368df227d866bfab74d9a604e626cbac1baa3db023796f7541aeacb1fc6",
       "files": [
         {
           "path": ".claude-plugin/plugin.json",
-          "sha256": "b62bda7da2797cc4bfaf47aa8a3514c72f6bdc622249f004fdb1f386e81c1f80"
+          "sha256": "25a9a6aaf1832e3e4a883c500f2b45bcee41ce70a4a0cd82e231d75b6a80887d"
         },
         {
           "path": ".mcp.json",
@@ -21,7 +21,7 @@
         },
         {
           "path": "skills/tablin-agent-link/SKILL.md",
-          "sha256": "d4cbe56c477246548b2d806f3852633afe87955927ba2d82d0d3e3a476aeb632"
+          "sha256": "b24dc74b5e3b5dfc958971f71a1d9da1063444349cc1d410ebe94d4841fb3e19"
         },
         {
           "path": "README.md",
@@ -35,11 +35,11 @@
       "folder": "tablin-claude-code",
       "zip": null,
       "archive": "dist/tablin-claude-code.zip",
-      "sha256": "570bb9812cd8ecb4ad017de3a35d651d436ae2c8e6009d42c19c5cea517e6c89",
+      "sha256": "04cfbc99c58c5cb6d916d076a44226ea50c405cacf07a77972b94da470b8cd3c",
       "files": [
         {
           "path": ".claude-plugin/plugin.json",
-          "sha256": "8fe4f2b84f5ae9af0b4f69ad734f82733e6fd60ec398c6dc69d77775ac835165"
+          "sha256": "6a691317b39270aa7fbfe5e5f73bf62575ddf7d1d762d05d11c2dd2a1f342aa9"
         },
         {
           "path": ".mcp.json",
@@ -47,7 +47,7 @@
         },
         {
           "path": "skills/tablin-agent-link/SKILL.md",
-          "sha256": "d4cbe56c477246548b2d806f3852633afe87955927ba2d82d0d3e3a476aeb632"
+          "sha256": "b24dc74b5e3b5dfc958971f71a1d9da1063444349cc1d410ebe94d4841fb3e19"
         },
         {
           "path": "README.md",
@@ -55,7 +55,7 @@
         },
         {
           "path": ".claude-plugin/marketplace.json",
-          "sha256": "82f20d036f0187e33d388313c92187521fe8bfb62817e487aaaabeecff9ae7bf"
+          "sha256": "ba49befd7af3b104e5921212381b2802a90150d700bcf138d601bf87d7a78974"
         }
       ]
     },
@@ -65,7 +65,7 @@
       "folder": "tablin-chatgpt",
       "zip": null,
       "archive": "dist/tablin-chatgpt.zip",
-      "sha256": "e6a47c680975dab87a7d9ec76c1e36fb0b43239bf6be96e8cc49de1c44151e53",
+      "sha256": "35864b8705a4472196a76e1255be0a94a8d0f06c706ee5dae623a349ef49465f",
       "files": [
         {
           "path": ".agents/plugins/marketplace.json",
@@ -73,7 +73,7 @@
         },
         {
           "path": "plugins/tablin-agent-link/plugin.json",
-          "sha256": "a650fbd811d3df633fe8b5d731545614d535fc3b7e84dbe53a45eddecbe6c5e6"
+          "sha256": "7eb0a7d87eaae37cbeca70fa1f252f8baa63c06b1a095fafcdc7c5a4b8346989"
         },
         {
           "path": "plugins/tablin-agent-link/mcp.json",
@@ -81,7 +81,7 @@
         },
         {
           "path": "plugins/tablin-agent-link/skills/tablin-agent-link/SKILL.md",
-          "sha256": "d4cbe56c477246548b2d806f3852633afe87955927ba2d82d0d3e3a476aeb632"
+          "sha256": "b24dc74b5e3b5dfc958971f71a1d9da1063444349cc1d410ebe94d4841fb3e19"
         },
         {
           "path": "README.md",
@@ -95,11 +95,11 @@
       "folder": "tablin-agent-link-perplexity",
       "zip": "tablin-agent-link-perplexity.zip",
       "archive": "dist/tablin-agent-link-perplexity.zip",
-      "sha256": "445543ed4199e00604a33a54032e295f7b775c879d7340c7239e36b4cbc3c09d",
+      "sha256": "385353f32a772e1fbe4884e66535b077e32280adf148b25018f464189959671c",
       "files": [
         {
           "path": "plugin.json",
-          "sha256": "eb0f7a52ab63a5662dc3841d21d4b0f619ecd383c2bb2b03023b836cd7618c6b"
+          "sha256": "3e8d6882791588d705d8f3ec8ca1d6184c01d15b19daf585d721f58baecfc54a"
         },
         {
           "path": "mcp.json",
@@ -107,7 +107,7 @@
         },
         {
           "path": "skills/tablin-agent-link/SKILL.md",
-          "sha256": "d4cbe56c477246548b2d806f3852633afe87955927ba2d82d0d3e3a476aeb632"
+          "sha256": "b24dc74b5e3b5dfc958971f71a1d9da1063444349cc1d410ebe94d4841fb3e19"
         },
         {
           "path": "README.md",
@@ -121,11 +121,11 @@
       "folder": "tablin-cursor",
       "zip": null,
       "archive": "dist/tablin-cursor.zip",
-      "sha256": "c9b23f70fd6f05fe5c3201b32337b806080062c61bdf321e78b29dff9389f5b1",
+      "sha256": "54b7b994918c0452c14a37a4d8d783f161de25028fe93db85bd2da08e79582f5",
       "files": [
         {
           "path": ".cursor-plugin/plugin.json",
-          "sha256": "5bbfd3e0944a170602355289b84541ad27ee5611232848e756f026fa0663c114"
+          "sha256": "fd9aa62702172d4797e44b6202f8a8806fdb9805bbfee3d2ded69db4daddee02"
         },
         {
           "path": "mcp.json",
@@ -133,7 +133,7 @@
         },
         {
           "path": "skills/tablin-agent-link/SKILL.md",
-          "sha256": "d4cbe56c477246548b2d806f3852633afe87955927ba2d82d0d3e3a476aeb632"
+          "sha256": "b24dc74b5e3b5dfc958971f71a1d9da1063444349cc1d410ebe94d4841fb3e19"
         },
         {
           "path": "README.md",
@@ -147,11 +147,11 @@
       "folder": "tablin-vscode",
       "zip": null,
       "archive": "dist/tablin-vscode.zip",
-      "sha256": "6fb854c4c7747a2aa513324822902c16a7e2c60f422ef54896ddfc98fdad44cb",
+      "sha256": "ff29dec091ace9e5f26fb6bdf6800cbc8d8718d0314126b09d26ab8b5880acb6",
       "files": [
         {
           "path": "plugin.json",
-          "sha256": "2ea9df0abfd4b96663e34277b5484a909b65664cb980e2a1221bdd828f5d0ac7"
+          "sha256": "e704bef3627b465071d9eb1329c5a8a806e6fb6df13a5f4f892ed70fddcfdc6f"
         },
         {
           "path": "mcp.json",
@@ -159,7 +159,7 @@
         },
         {
           "path": "skills/tablin-agent-link/SKILL.md",
-          "sha256": "d4cbe56c477246548b2d806f3852633afe87955927ba2d82d0d3e3a476aeb632"
+          "sha256": "b24dc74b5e3b5dfc958971f71a1d9da1063444349cc1d410ebe94d4841fb3e19"
         },
         {
           "path": "README.md",
@@ -173,7 +173,7 @@
       "folder": "tablin-windsurf",
       "zip": null,
       "archive": "dist/tablin-windsurf.zip",
-      "sha256": "a8b86936facce36eae6834cf6636cf7de03bc17f6280ff5b8ea131a69e656357",
+      "sha256": "96dbd9ab17635c8d8a616527f9a3ae0fcb8b3dccbeb9c344f0c9595fcec6f7ae",
       "files": [
         {
           "path": "mcp_config.json",
@@ -181,7 +181,7 @@
         },
         {
           "path": "skills/tablin-agent-link/SKILL.md",
-          "sha256": "d4cbe56c477246548b2d806f3852633afe87955927ba2d82d0d3e3a476aeb632"
+          "sha256": "b24dc74b5e3b5dfc958971f71a1d9da1063444349cc1d410ebe94d4841fb3e19"
         },
         {
           "path": "README.md",
@@ -195,15 +195,15 @@
       "folder": "tablin-gemini",
       "zip": null,
       "archive": "dist/tablin-gemini.zip",
-      "sha256": "c7850ae79891ea6d115498a4484803425e6c4b0d46be2f222f1894c1d30ebc34",
+      "sha256": "8873b2dfaeaf91ca90e4c45f068849a2f42239c75fc53917f78905ba6eda1ad3",
       "files": [
         {
           "path": "gemini-extension.json",
-          "sha256": "9049a54374005bab997d1714c8b2af15466670b1331d344305d1046afd15bbb9"
+          "sha256": "bed917edb45a54ff487f36f8c492bfd680db152e4be8e02a7b19c9af634a9842"
         },
         {
           "path": "skills/tablin-agent-link/SKILL.md",
-          "sha256": "d4cbe56c477246548b2d806f3852633afe87955927ba2d82d0d3e3a476aeb632"
+          "sha256": "b24dc74b5e3b5dfc958971f71a1d9da1063444349cc1d410ebe94d4841fb3e19"
         },
         {
           "path": "README.md",
@@ -217,7 +217,7 @@
       "folder": "tablin-codex",
       "zip": null,
       "archive": "dist/tablin-codex.zip",
-      "sha256": "4e68922d0db48897272aa23efedea738b6df9d6e6189f8c40862a0b1af4f4257",
+      "sha256": "f99f4101b2660b288a789b88164d65858c467d0b32294db99b058329a033fe78",
       "files": [
         {
           "path": ".agents/plugins/marketplace.json",
@@ -225,7 +225,7 @@
         },
         {
           "path": "plugins/tablin-agent-link/plugin.json",
-          "sha256": "969b4b612b430fa332a47571384c732e967492bab5fdb6a7707084c9983968e2"
+          "sha256": "70bbb486d229137c24c800a09b1d2f624c3b3e8a51aae644a666ba10ee4a342f"
         },
         {
           "path": "plugins/tablin-agent-link/mcp.json",
@@ -233,7 +233,7 @@
         },
         {
           "path": "plugins/tablin-agent-link/skills/tablin-agent-link/SKILL.md",
-          "sha256": "d4cbe56c477246548b2d806f3852633afe87955927ba2d82d0d3e3a476aeb632"
+          "sha256": "b24dc74b5e3b5dfc958971f71a1d9da1063444349cc1d410ebe94d4841fb3e19"
         },
         {
           "path": "README.md",
